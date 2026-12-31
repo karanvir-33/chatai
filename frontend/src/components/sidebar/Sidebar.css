@@ -1,0 +1,83 @@
+.sidebar {
+    background-color: #171717;
+    color: #b4b4b4;
+    animation: sidebarSlideIn 1s ease;
+}
+
+@keyframes sidebarSlideIn {
+  from {
+    transform: translateX(-24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.topbar,
+li,
+.upgradeRow {
+    cursor: pointer;
+}
+
+.topbar {
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    background-color: transparent;
+    border-radius: 0.7rem;
+}
+
+li,
+.upgradeRow {
+    border-radius: 0.7rem;
+}
+
+li {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.topbar:hover,
+li:hover,
+.upgradeRow:hover {
+    background-color: rgba(180, 180, 180, 0.05);
+    opacity: 0.7;
+}
+
+li:hover,
+.upgradeRow:hover {
+    opacity: 0.7;
+}
+
+.deleteIcon {
+    display: none;
+}
+
+li:hover .deleteIcon {
+    display: inline;
+}
+
+.deleteIcon:hover {
+    color: red;
+}
+
+.sidebarMenu {
+    overflow-y: scroll;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.22) transparent;
+    min-height: 90vh;
+    max-height: 90vh;
+}
+
+.sidebarLogo {
+    width: 1.65rem;
+}
+
+.sidebarToggleIcon {
+    font-size: 1.125rem;
+}
+
+.highlighted {
+    background-color: rgba(180, 180, 180, 0.1);
+    border-radius: 10px;
+}
